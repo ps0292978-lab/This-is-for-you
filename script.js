@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const dust = [];
 
   let shapes = {};
-  let currentShape = "BE";
+  let currentShape = "I";
 
   let cols = Math.ceil(width / GRID_SPACING);
   let rows = Math.ceil(height / GRID_SPACING);
@@ -37,19 +37,19 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   const colors = {
-    BE: {
+    I: {
       h: 340,
       s: 95,
       l: 60
     },
 
-    STRONG: {
+    LOVE: {
       h: 355,
       s: 100,
       l: 52
     },
 
-    LILY: {
+    YOU: {
       h: 260,
       s: 90,
       l: 65
@@ -235,21 +235,21 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const octx = offscreen.getContext("2d");
 
-    shapes.BE = makeText(
+    shapes.I = makeText(
       octx,
-      "BE",
+      "I",
       "800 22vw Outfit"
     );
 
-    shapes.STRONG = makeText(
+    shapes.LOVE = makeText(
       octx,
-      "STRONG ♥",
+      "LOVE ♥",
       "800 10vw Outfit"
     );
 
-    shapes.LILY = makeText(
+    shapes.YOU = makeText(
       octx,
-      "LILY",
+      "YOU",
       "800 18vw Outfit"
     );
   }

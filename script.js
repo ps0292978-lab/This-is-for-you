@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const dust = [];
 
   let shapes = {};
-  let currentShape = "I";
+  let currentShape = "BE";
 
   let cols = Math.ceil(width / GRID_SPACING);
   let rows = Math.ceil(height / GRID_SPACING);
